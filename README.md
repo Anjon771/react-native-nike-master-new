@@ -1,9 +1,20 @@
-# react-native-nike
+# Again!
 
-A simple UI design for a Nike based product screen using React Native.
+A shop for skipping ropes. It works on phones and computers.
 
-Preview:
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-<img width="375" alt="Screen Shot 2020-10-16 at 5 13 36 PM" src="https://user-images.githubusercontent.com/34965292/96323663-02894a00-0fd3-11eb-91d9-9b2afac9ee5c.png">
+## Run it
 
-<img width="372" alt="Screen Shot 2020-10-16 at 5 13 44 PM" src="https://user-images.githubusercontent.com/34965292/96323666-04eba400-0fd3-11eb-8b42-a25cf86b862b.png">
+Open `index.html` in a browser. There is nothing to install.
+
+## Change it
+
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
+
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Based on react-native-nike, a React Native app. The page, styles and scripts were rewritten; the pictures were drawn for this version. The original source is kept in `react-native-app/`.
